@@ -1,11 +1,12 @@
 # **Project Proposal**
 
-#Team Members: Vasanta P, Laurane Gerber, Parisa Ch, Victoria Sandoval
+## Team Members: 
+Vasanta P, Laurane Gerber, Parisa Ch, Victoria Sandoval
 
 **To do: Form groups, Outline project ideas, Perform an initial data exploration, Begin research of datasets, Submit a project proposal for approval, develop your project with your team**
 
 ## Introduction (What we want to do and what data we are looking at):
-A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has spread rapidly worldwide and was officially declared to be a pandemic by the WHO. To better understand the data available about it, we will be doing exploratory data analysis of the available COVID 19 data.  The goal of the project is to study the impact of COVID 19 across the world using Python, Pandas and Matplotlib and present visualizations to show our analysis.(please add on to this or modify as needed)  
+A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has spread rapidly worldwide and was officially declared to be a pandemic by the WHO. To better understand the data available about it, we will be doing exploratory data analysis of the available COVID 19 data.  The goal of the project is to study the impact of COVID 19 across the world using Python, Pandas and Matplotlib and present visualizations to show our analysis.
 
 ##  Methods:
 
@@ -13,7 +14,7 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 
 ## Conclusions:
 
-Research questions to answer:
+## Research questions to answer:
 1. Correlation between cases and amount of people vaccinated 
 2. GDP versus vaccines/cases 
 3. Relation between rate of vaccination and mortality rate 
@@ -24,12 +25,12 @@ Research questions to answer:
 8. Hospitalization rate by country 
 9. If people with preexisting conditions are more prone to be hospitalized or die 
 
-Datasets to be used:
+## Datasets to be used:
 1. Our World In Data - COVID 19 data, Vaccination data and Hospitalization data
 2. Kaggle - Vaccination data by State
 3. Rapid API - COVID 19 data 
 
-Breakdown of Tasks:
+## Breakdown of Tasks:
 1. Development - Use Pandas to clean and format your dataset or datasets.
    Create a Jupyter notebook describing the data exploration and cleanup process.
    Create a Jupyter notebook illustrating the final data analysis.
