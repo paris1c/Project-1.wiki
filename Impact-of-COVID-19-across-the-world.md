@@ -10,3 +10,18 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 ##  Results:
 
 ## Conclusions:
+
+
+
+
+Questions we came up with;
+1. Correlation between cases and amount of people vaccinated 
+2. GDP versus vaccines/cases 
+3. Relation between rate of vaccination and mortality rate 
+4. Age and mortality rate
+5. Age and vaccination rate 
+6. How effective the vaccination is in each country 
+7. New cases over time by country 
+8. Hospitalization rate by country 
+9. If people with preexisting conditions are more prone to be hospitalized or die 
+ 
