@@ -15,15 +15,15 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 ## Conclusions:
 
 ## Research questions to answer:
-1. Correlation between cases and amount of people vaccinated 
-2. GDP versus vaccines/cases 
+1. Correlation between cases and amount of people vaccinated - Parisa
+2. GDP versus vaccines/cases - parisa
 3. Relation between rate of vaccination and mortality rate 
-4. Age and mortality rate
-5. Age and vaccination rate 
-6. How effective the vaccination is in each country 
-7. New cases over time by country 
-8. Hospitalization rate by country 
-9. If people with preexisting conditions are more prone to be hospitalized or die 
+4. Age and mortality rate -vasanta
+5. Age and vaccination rate - vasanta
+6. How effective the vaccination is in each country - Laurane
+7. New cases over time by country - Victoria 
+8. Hospitalization rate by country - Victoria
+9. If people with preexisting conditions are more prone to be hospitalized or die -Laurane
 
 ## Datasets to be used:
 1. Our World In Data - COVID 19 data, Vaccination data and Hospitalization data
