@@ -29,6 +29,7 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 1. Our World In Data - COVID 19 data, Vaccination data and Hospitalization data
 2. Kaggle - Vaccination data by State
 3. Rapid API - COVID 19 data 
+ 
 
 ## Breakdown of Tasks:
 1. Development - Use Pandas to clean and format your dataset or datasets.
