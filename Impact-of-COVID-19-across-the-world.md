@@ -18,7 +18,7 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 1. Correlation between cases and amount of people vaccinated - Parisa
 2. GDP versus vaccines/cases - parisa
 3. Relation between rate of vaccination and mortality rate 
-4. Age and mortality rate -vasanta
+4. Trend of Covid related total deaths by country  -vasanta
 5. Age and vaccination rate - vasanta
 6. How effective the vaccination is in each country - Laurane
 7. New cases over time by country - Victoria 
