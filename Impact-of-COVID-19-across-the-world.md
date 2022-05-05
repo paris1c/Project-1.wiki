@@ -19,7 +19,7 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 2. GDP versus vaccines/cases - parisa
 3. Relation between rate of vaccination and mortality rate 
 4. Trend of Covid related total deaths by country  -vasanta
-5. Age and vaccination rate - vasanta
+5. Progress of fully vaccinated people in the world by continent - vasanta
 6. How effective the vaccination is in each country - Laurane
 7. New cases over time by country - Victoria 
 8. Hospitalization rate by country - Victoria
