@@ -17,7 +17,6 @@ A novel corona virus (COVID 19) was identified in 2019 in Wuhan China. It has sp
 ## Research questions to answer:
 1. Correlation between cases and amount of people vaccinated - Parisa
 2. GDP versus vaccines/cases - parisa
-3. Relation between rate of vaccination and mortality rate 
 4. Trend of Covid related total deaths by country  -vasanta
 5. Progress of fully vaccinated people in the world by country - vasanta
 6. How effective the vaccination is in each country - Laurane
